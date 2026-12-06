@@ -24,6 +24,7 @@ jobs:
           cp app_AndroidManifest.xml android/app/src/main/AndroidManifest.xml
 
       - name: Install dependencies
+      
         run: flutter pub get
 
       - name: Build Release APK
